@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yadel Yonas Hailu - Resume</title>
+  
+  <!-- Fonts: Latin Modern / Computer Modern serif style -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Latin+Modern+Roman&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Times+New+Roman&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    @page {
+      size: letter;
+      margin: 0.32in 0.4in;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Latin Modern Roman", "Computer Modern Roman", "Times New Roman", Times, serif;
+      color: #000;
+      background-color: #fff;
+      font-size: 9.3pt;
+      line-height: 1.26;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .resume-container {
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    h1.name {
+      font-size: 21pt;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+      font-family: inherit;
+    }
+
+    .subtitle {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #222;
+      margin-bottom: 5px;
+      letter-spacing: 0.5px;
+    }
+
+    .contact-info {
+      font-size: 8.8pt;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .contact-item {
+      color: #000;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .contact-item i {
+      font-size: 8.5pt;
+    }
+
+    .separator {
+      color: #000;
+      font-weight: 400;
+      margin: 0 1px;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 10.8pt;
+      font-weight: 700;
+      text-transform: none;
+      color: #000;
+      border-bottom: 0.75pt solid #000;
+      padding-bottom: 1px;
+      margin-bottom: 3px;
+    }
+
+    p.summary {
+      text-align: justify;
+      font-size: 9.2pt;
+      line-height: 1.26;
+    }
+
+    /* Flex items for education & experience headers */
+    .row-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-weight: 700;
+      font-size: 9.4pt;
+    }
+
+    .row-subheader {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 9.2pt;
+    }
+
+    .institution, .job-title, .project-title {
+      font-weight: 700;
+    }
+
+    .date, .location, .gpa {
+      font-weight: 400;
+    }
+
+    .coursework {
+      font-size: 9pt;
+      margin-top: 2px;
+      line-height: 1.24;
+    }
+
+    /* Skills List */
+    .skills-list {
+      font-size: 9.2pt;
+      line-height: 1.26;
+    }
+
+    .skills-list div {
+      margin-bottom: 1.5px;
+    }
+
+    .skill-category {
+      font-weight: 700;
+    }
+
+    /* Lists & Bullet points */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 15px;
+      margin-top: 2px;
+    }
+
+    ul.bullet-list li {
+      font-size: 9pt;
+      line-height: 1.23;
+      margin-bottom: 1.5px;
+      text-align: justify;
+    }
+
+    /* Project Specifics */
+    .project-item {
+      margin-bottom: 4.5px;
+    }
+
+    .project-tech {
+      font-style: italic;
+      font-size: 8.8pt;
+      color: #111;
+      margin-bottom: 1px;
+    }
+
+    /* Certifications */
+    ul.cert-list {
+      list-style-type: disc;
+      padding-left: 15px;
+    }
+
+    ul.cert-list li {
+      font-size: 9.2pt;
+      line-height: 1.24;
+    }
+
+    @media print {
+      body {
+        background: none;
+      }
+      .resume-container {
+        padding: 0;
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="resume-container">
+  
+  <!-- Header -->
+  <header>
+    <h1 class="name">YADEL YONAS HAILU</h1>
+    <div class="subtitle">Computer Science Graduate & Software Engineer</div>
+    <div class="contact-info">
+      <span class="contact-item"><i class="fa-solid fa-phone"></i> +251-0980660706</span>
+      <span class="separator">|</span>
+      <a class="contact-item" href="mailto:yadel.hailu23@gmail.com"><i class="fa-solid fa-envelope"></i> yadel.hailu23@gmail.com</a>
+      <span class="separator">|</span>
+      <span class="contact-item"><i class="fa-solid fa-location-dot"></i> Ethiopia, Addis Ababa</span>
+      <span class="separator">|</span>
+      <a class="contact-item" href="https://github.com/yadelhailu" target="_blank"><i class="fa-brands fa-github"></i> github.com/yadelhailu</a>
+      <span class="separator">|</span>
+      <a class="contact-item" href="https://linkedin.com/in/yadel-yonas-4404b4301" target="_blank"><i class="fa-brands fa-linkedin"></i> linkedin.com/in/yadel-yonas-4404b4301</a>
+      <span class="separator">|</span>
+      <a class="contact-item" href="https://alexchen.dev" target="_blank"><i class="fa-solid fa-globe"></i> alexchen.dev</a>
+    </div>
+  </header>
+
+  <!-- Professional Summary -->
+  <section>
+    <h2 class="section-title">Professional Summary</h2>
+    <p class="summary">
+      Computer Science undergraduate with internship experience in full-stack web and mobile application development using Python, SQL, JavaScript, React Native, React.js, Node.js, Express.js, and MongoDB. Skilled in RESTful API design, database architecture, authentication, and mobile app deployment. Proficient in Git, Docker, and data-driven software engineering.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section>
+    <h2 class="section-title">Education</h2>
+    <div class="row-header">
+      <span class="institution">SRM University AP (2023 – 2026) — INDIA-AP</span>
+      <span class="date">May 2026</span>
+    </div>
+    <div class="row-subheader">
+      <span>Bachelor of Science in Computer Science</span>
+      <span class="gpa">GPA: 8.14</span>
+    </div>
+    <div class="coursework">
+      <span class="skill-category">Relevant Coursework:</span> Data Structures & Algorithms, Operating Systems, Database Management Systems, Distributed Systems, Computer Networks, Software Engineering Principles, Object-Oriented Architecture
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-list">
+      <div><span class="skill-category">Languages:</span> JavaScript, Python, C, Java (Fundamentals), HTML5/CSS3</div>
+      <div><span class="skill-category">Mobile & Frontend:</span> React Native, React.js, Mobile UI/UX Design, REST API Integration</div>
+      <div><span class="skill-category">Backend & Databases:</span> Node.js, Express.js, MongoDB, MySQL, JWT Authentication</div>
+      <div><span class="skill-category">Tools & DevOps:</span> Git, GitHub, Docker, VS Code, Postman</div>
+      <div><span class="skill-category">Soft Skills:</span> Strategic Planning, Cross-functional Collaboration, Business Communication, Problem Solving.</div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section>
+    <h2 class="section-title">Experience</h2>
+    <div class="row-header">
+      <span>Mobile App Development Intern | CODTECH IT SOLUTIONS PVT. LTD</span>
+      <span class="date">Jun 2025 - Aug 2025</span>
+    </div>
+    <ul class="bullet-list">
+      <li>Engineered responsive mobile application screens and intuitive user navigation flows using mobile development frameworks and modern JavaScript.</li>
+      <li>Took on increasing ownership by independently designing 10+ reusable mobile components, state handlers, and API integrations for core app features.</li>
+      <li>Collaborated with team mentors using Git and Agile practices to refine application architecture and ship project deliverables on schedule.</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2 class="section-title">Projects</h2>
+    
+    <div class="project-item">
+      <div class="row-header">
+        <span class="project-title">Expense Tracker Mobile App (ExpenseTrackerApp)</span>
+      </div>
+      <div class="project-tech">React Native, JavaScript, Node.js, Express.js, MongoDB, REST APIs</div>
+      <ul class="bullet-list">
+        <li>Architected a mobile personal finance tracking application enabling users to record daily income, manage expense categories, and monitor financial statistics.</li>
+        <li>Implemented secure RESTful endpoints and MongoDB database schemas for transaction logging, category budget management, and user authentication.</li>
+        <li>Designed an intuitive mobile UI with real-time balance calculations and interactive spending summary breakdowns.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="row-header">
+        <span class="project-title">MY-RIDE Share Application (MY-RIDE-share)</span>
+      </div>
+      <div class="project-tech">React Native, Mobile App Development, Node.js, Express.js, MongoDB, Location Services</div>
+      <ul class="bullet-list">
+        <li>Developed a ride-sharing mobile application connecting riders and drivers with route calculation and estimated trip fare features.</li>
+        <li>Integrated user role handling, trip status updates, and driver availability states for streamlined urban transport tracking.</li>
+        <li>Built robust backend APIs with Express.js and MongoDB to handle concurrent ride requests and store user trip history securely.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="row-header">
+        <span class="project-title">Fitness Tracker App (FitnessTracker)</span>
+      </div>
+      <div class="project-tech">React Native, JavaScript, Mobile UI/UX, REST APIs</div>
+      <ul class="bullet-list">
+        <li>Built a cross-platform mobile fitness tracking application allowing users to log workout routines, set daily activity goals, and monitor progress.</li>
+        <li>Created modular UI components with progress tracking charts and exercise activity histories to maximize user engagement.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="row-header">
+        <span class="project-title">Simple Media Application (simple-media-app)</span>
+      </div>
+      <div class="project-tech">JavaScript, Mobile Development, Media Streaming, REST APIs</div>
+      <ul class="bullet-list">
+        <li>Developed a lightweight mobile media application for browsing, playing, and managing audio/video media content with responsive controls.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section>
+    <h2 class="section-title">Certifications</h2>
+    <ul class="cert-list">
+      <li>MongoDB Associate Developer</li>
+    </ul>
+  </section>
+
+</div>
+
+</body>
+</html>
